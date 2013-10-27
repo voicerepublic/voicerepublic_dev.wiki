@@ -11,8 +11,6 @@ h1. Deployment
 
 h1. Faye
 
-h2. Setup
-
 Faye needs to be restarted for two reasons:
 
 # When you want to get rid of the history (of the chat)
@@ -31,7 +29,7 @@ Privileges are *not* maintained in cdist, but done manually in the database.
 
 The rails user has now also manually setup a password, the sphinx role is probably not needed anymore.
 
-h1. Statistics
+h1. RTMP Statistics
 
 http://kluuu.com:8080/stat
 
@@ -46,12 +44,8 @@ https://wiki.panter.ch/moin/FlexibleRailsHosting#Developer_Driven_Monit
 
 Access the monit statistics by:
 
-#  ssh rails@kluuu-staging.panter.ch -L 2812:localhost:2812
+#  ssh rails@kluuu.com -L 2812:localhost:2812
 # visit http://localhost:2812/private_pub
-
-h1. Saving the old system Klu and Klu2
-
-rails@kluuu-production.panter.ch:/home/rails/dump
 
 h2. Database dumps
 
