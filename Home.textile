@@ -1,0 +1,99 @@
+h1. Deployment
+
+# If the server restarted, redeploy.
+
+# nginx startup
+## ~/nginx-rtmp/nginx-1.5.3/objs/nginx -p ~/nginx-rtmp/nginx-run/ -c ~/nginx-rtmp/nginx-run/conf/nginx.conf
+
+# Faye
+## In a screen session:
+## RAILS_ENV=production bundle exec rackup -d private_pub.ru -s thin -E production -P tmp/pids/faye.pid -D
+
+h1. Faye
+
+h2. Setup
+
+Faye needs to be restarted for two reasons:
+
+# When you want to get rid of the history (of the chat)
+# When you changed the private_pub.ru file
+
+*Important*
+
+Keep in mind that the ~/app/current directory changes on redeploy. So change to the current directory when you want to restart.
+
+h1. Sphinx
+
+An additional postgres role is created for use with sphinx, because sphinx requires a user with password (!)
+See http://robsanheim.com/2009/09/29/postgresql-and-sphinx-and-fe_sendauth-no-password-supplied/
+
+Privileges are *not* maintained in cdist, but done manually in the database.
+
+The rails user has now also manually setup a password, the sphinx role is probably not needed anymore.
+
+h1. Statistics
+
+http://kluuu.com:8080/stat
+
+h1. Backup of old Production (Klu2) server
+
+See rails@kluuu-production.panter.ch:~/dump/README
+
+
+h1. Monitoring of issues
+
+https://wiki.panter.ch/moin/FlexibleRailsHosting#Developer_Driven_Monit
+
+Access the monit statistics by:
+
+#  ssh rails@kluuu-staging.panter.ch -L 2812:localhost:2812
+# visit http://localhost:2812/private_pub
+
+h1. Saving the old system Klu and Klu2
+
+rails@kluuu-production.panter.ch:/home/rails/dump
+
+h2. Database dumps
+
+kluuu2_production.db
+kluuu_production.db
+
+h2. Database in CSV Format
+
+https://pm.panter.ch/attachments/download/1719/kluuu_production.zip
+
+https://pm.panter.ch/attachments/download/1720/kluuu2_production.zip
+
+h2. Archives of 'system' folders with user assests
+
+kluuu2_production.system.tar.gz
+kluuu_production.system.tar.gz
+
+h2. Dump of main partition
+
+ubuntu-md2.fsa
+fsarchiver: http://www.fsarchiver.org/QuickStart
+
+h2. Information about server:
+
+<pre>
+martin@a:~$ df -h
+Filesystem Size Used Avail Use% Mounted on
+/dev/md2 1016G 15G 951G 2% /
+udev 7.9G 16K 7.9G 1% /dev
+tmpfs 3.2G 304K 3.2G 1% /run
+none 5.0M 0 5.0M 0% /run/lock
+none 7.9G 0 7.9G 0% /run/shm
+/dev/md3 1.7T 12G 1.6T 1% /home
+/dev/md1 496M 66M 405M 14% /boot
+
+
+martin@a:/var/www$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description: Ubuntu 11.10
+Release: 11.10
+Codename: oneiric
+
+filesystem: ext4
+</pre>
