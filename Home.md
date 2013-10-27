@@ -1,1 +1,6 @@
+## KluuU Wiki
+
+_This_ is the central place to document the KluuU system.
+
 ### [[Server Setup|Server-Setup]]
+### [[Flexible Rails Hosting|Flexible-Rails-Hosting]]
