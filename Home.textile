@@ -1,1 +1,1 @@
-[[Server Setup|ServerSetup]]
+[[Server Setup|Server-Setup]]
