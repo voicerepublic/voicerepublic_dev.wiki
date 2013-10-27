@@ -40,7 +40,7 @@ See rails@kluuu-production.panter.ch:~/dump/README
 
 h1. Monitoring of issues
 
-https://wiki.panter.ch/moin/FlexibleRailsHosting#Developer_Driven_Monit
+[[Developer Driven Monit|Flexible-Rails-Hosting#developer-driven-monit]]
 
 Access the monit statistics by:
 
@@ -52,11 +52,6 @@ h2. Database dumps
 kluuu2_production.db
 kluuu_production.db
 
-h2. Database in CSV Format
-
-https://pm.panter.ch/attachments/download/1719/kluuu_production.zip
-
-https://pm.panter.ch/attachments/download/1720/kluuu2_production.zip
 
 h2. Archives of 'system' folders with user assests
 
