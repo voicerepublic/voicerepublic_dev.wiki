@@ -4,3 +4,4 @@ _This_ is the central place to document the KluuU system.
 
 ### [[Server Setup|Server-Setup]]
 ### [[Flexible Rails Hosting|Flexible-Rails-Hosting]]
+### [[Legacy Servers|Legacy-Servers]]
