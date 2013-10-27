@@ -1,5 +1,20 @@
 h1. Deployment
 
+h2. Database
+
+<pre>
+root@kluuu ~ # su - postgres
+postgres@kluuu:~$ psql
+psql (9.1.9)
+Type "help" for help.
+
+postgres=# CREATE DATABASE rails_production OWNER rails;
+CREATE DATABASE
+postgres=# ALTER ROLE rails password 'duiaevv330zz';
+ALTER ROLE
+postgres=#
+</pre>
+
 # If the server restarted, redeploy.
 
 # nginx startup
