@@ -1,6 +1,6 @@
 h1. Deployment
 
-h2. General changes to server after having been configured with cdist
+h2. General changes after cdist
 
 h3. Nginx RTMP binary
 
