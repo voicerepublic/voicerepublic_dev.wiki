@@ -1,5 +1,29 @@
 h1. Deployment
 
+h2. General changes to server after having been configured with cdist
+
+h3. Nginx RTMP binary
+
+Our nginx rtmp binary is compiled on Debian 6, since we are running Debian 7, we need a couple backported libaries:
+
+ * libssl0.9.8_0.9.8o-4squeeze14_amd64.deb  
+ * libssl-dev_0.9.8o-4squeeze14_amd64.deb
+
+On current production I installed them here:
+
+/root/custom_packages
+     old version of libssl (because of dynamically compiled nginx)
+
+
+h3. Firewall
+
+# Faye
+iptables -A INPUT -p tcp --dport 9292 -j ACCEPT 
+
+# RTMP
+iptables -t filter -A OUTPUT -p tcp --dport 1935 -j ACCEPT
+iptables -t filter -A OUTPUT -p udp --dport 1935 -j ACCEPT
+
 h2. Database
 
 <pre>
