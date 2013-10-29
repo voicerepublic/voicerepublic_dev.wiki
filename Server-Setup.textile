@@ -14,6 +14,7 @@ On current production I installed them here:
 /root/custom_packages
      old version of libssl (because of dynamically compiled nginx)
 
+"Backup of Nginx RTMP binary + configuration":https://www.dropbox.com/sh/axuuz83z2exfg58/tB0K1-c9Bm
 
 h3. Firewall
 
