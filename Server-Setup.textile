@@ -16,6 +16,15 @@ On current production I installed them here:
 
 "Backup of Nginx RTMP binary + configuration":https://www.dropbox.com/sh/7nah48cd1b6pf1j/kExWW-1eY6
 
+h3. Recording directories
+
+<pre><code>
+mkdir /home/rails/recordings
+cd /home/rails/app/current/public
+ln -s /home/rails/app/shared/system system
+</code></pre>
+
+
 h3. Firewall
 
 # Faye
