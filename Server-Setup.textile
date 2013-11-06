@@ -24,6 +24,7 @@ cd /home/rails/app/current/public
 ln -s /home/rails/app/shared/system system
 </code></pre>
 
+Recordings are made into /home/rails/recordings in FLV format. They are then post-processed, converted into m4a. The m4a files are copied into the public/system/recordings path of the rails app. The original files are moved into an archive folder. Intermediate formats (wave) are deleted.
 
 h3. Firewall
 
