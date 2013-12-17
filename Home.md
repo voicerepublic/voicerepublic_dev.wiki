@@ -4,5 +4,6 @@ _This_ is the central place to document the KluuU system.
 
 ### [[Accounts|Accounts]]
 ### [[Server Setup|Server-Setup]]
+### [[E-Mail Setup|E-Mail]]
 ### [[Flexible Rails Hosting|Flexible-Rails-Hosting]]
 ### [[Legacy Servers|Legacy-Servers]]
