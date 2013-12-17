@@ -1,5 +1,13 @@
 After careful consideration concerning E-Mail, calender and contact setup, Munen went for atmailcloud.com - it has a modern interface and implements all three using standard protocols so that no client is at any disadvantage.
 
+### Webmail
+
+http://webmail.voicerepublic.com/
+
+### Setup for all devices
+
+https://voicerepublic.atmailcloud.com/index.php/index/activate/email/admin/
+
 ### Initial users:
 
     ole@voicerepublic.com, Ole, Kretschmann, Uashoh3I
