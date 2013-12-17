@@ -1,7 +1,6 @@
 After careful consideration concerning E-Mail, calender and contact setup, Munen went for atmailcloud.com - it has a modern interface and implements all three using standard protocols so that no client is at any disadvantage.
 
-
-Initial users:
+### Initial users:
 
     ole@voicerepublic.com, Ole, Kretschmann, Uashoh3I
     munen@voicerepublic.com, Munen Alain M., Lafon, Etahs8pe
@@ -11,3 +10,10 @@ Initial users:
     tobias@voicerepublic.com, Tobias, von Glenck, yooriPh3
 
     jss@voicerepublic.com, Jérôme, Sprenger Sèvegrand, yee6ooWo
+
+
+### DNS Configuration
+
+   @                        IN MX 10   mx-a.atmailcloud.com.
+   @                        IN MX 20   mx-b.atmailcloud.com.
+   webmail                  IN CNAME   web-a.atmailcloud.com.
