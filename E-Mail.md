@@ -1,0 +1,13 @@
+After careful consideration concerning E-Mail, calender and contact setup, Munen went for atmailcloud.com - it has a modern interface and implements all three using standard protocols so that no client is at any disadvantage.
+
+
+Initial users:
+
+ole@voicerepublic.com, Ole, Kretschmann, Uashoh3I
+munen@voicerepublic.com, Munen Alain M., Lafon, Etahs8pe
+phil@voicerepublic.com, Phil, Hofmann, Ainik9qu
+patrick@voicerepublic.com, Patrick N., Frank, ietiey1D
+martin@voicerepublic.com, Martin, Meyer, daihai9N
+tobias@voicerepublic.com, Tobias, von Glenck, yooriPh3
+
+jss@voicerepublic.com, Jérôme, Sprenger Sèvegrand, yee6ooWo
