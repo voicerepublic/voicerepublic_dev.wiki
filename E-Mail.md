@@ -14,6 +14,6 @@ After careful consideration concerning E-Mail, calender and contact setup, Munen
 
 ### DNS Configuration
 
-   @                        IN MX 10   mx-a.atmailcloud.com.
-   @                        IN MX 20   mx-b.atmailcloud.com.
-   webmail                  IN CNAME   web-a.atmailcloud.com.
+    @                        IN MX 10   mx-a.atmailcloud.com.
+    @                        IN MX 20   mx-b.atmailcloud.com.
+    webmail                  IN CNAME   web-a.atmailcloud.com.
