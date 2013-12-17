@@ -8,6 +8,11 @@ http://webmail.voicerepublic.com/
 
 https://voicerepublic.atmailcloud.com/index.php/index/activate/email/admin/
 
+### Setup new user
+
+ * http://voicerepublic.atmailcloud.com/index.php/admin/index
+ * Login to this user and change time zone in settings to Europe/Zurich
+
 ### Initial users:
 
     ole@voicerepublic.com, Ole, Kretschmann, Uashoh3I
