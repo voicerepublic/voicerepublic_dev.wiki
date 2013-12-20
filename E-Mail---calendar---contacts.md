@@ -10,12 +10,19 @@ https://voicerepublic.atmailcloud.com/index.php/index/activate/email/admin/
 
 ### Setup for Android
 
-#### Email (IMAP)
+Email (IMAP) is piece of cake.
 
 #### CalDAV
 
- * Install [CalDAV Sync Free Beta](https://play.google.com/store/apps/details?id=org.gege.caldavsyncadapter)
- * Go to "Settings > Add Account > " 
+ * Install [Caldav Sync Free Beta](https://play.google.com/store/apps/details?id=org.gege.caldavsyncadapter)
+ * Go to "Settings > Add Account > CalDav Sync Adapter" 
+ * Enter you credentials
+   * User: xxx@voicerepublic.com
+   * Password: your webmail password (see below)
+   * URL: http://voicerepublic.atmailcloud.com:8008
+   * Account name: xxx@voicerepublic.com
+ * Go to "Calendar > Settings > Add Account", select CalDav Sync Adapter.
+ * Go to "Calendar > Settings > xxx@voicerepublic.com", check sync.
 
 <img src='images/screenshot_2013-12-19-17-09-58.png' width='200' />
 <img src='images/screenshot_2013-12-19-17-11-40.png' width='200' />
