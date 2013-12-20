@@ -16,9 +16,9 @@ https://voicerepublic.atmailcloud.com/index.php/index/activate/email/admin/
 
  * [CalDAV Sync Free Beta](https://play.google.com/store/apps/details?id=org.gege.caldavsyncadapter)
 
-<img src='images/screenshot_2013-12-19-17-09-58.png' style='width: 200px' />
-<img src='images/screenshot_2013-12-19-17-11-22.png' style='width: 200px' />
-<img src='images/screenshot_2013-12-19-17-11-40.png' style='width: 200px' />
+<img src='images/screenshot_2013-12-19-17-09-58.png' width='200' />
+<img src='images/screenshot_2013-12-19-17-11-22.png' width='200' />
+<img src='images/screenshot_2013-12-19-17-11-40.png' width='200' />
 
 ## Setup new user
 
