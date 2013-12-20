@@ -8,6 +8,14 @@ http://webmail.voicerepublic.com/
 
 https://voicerepublic.atmailcloud.com/index.php/index/activate/email/admin/
 
+### Setup for Android
+
+#### Email (IMAP)
+
+#### CalDAV
+
+ * [CalDAV Sync Free Beta](https://play.google.com/store/apps/details?id=org.gege.caldavsyncadapter)
+
 ## Setup new user
 
  * http://voicerepublic.atmailcloud.com/index.php/admin/index
