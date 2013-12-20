@@ -46,3 +46,5 @@ Password: password given in atmailcloud admin interface
     @                        IN MX 10   mx-a.atmailcloud.com.
     @                        IN MX 20   mx-b.atmailcloud.com.
     webmail                  IN CNAME   web-a.atmailcloud.com.
+
+<style>img[alt=Screenshot] { width: 200px; }<style>
