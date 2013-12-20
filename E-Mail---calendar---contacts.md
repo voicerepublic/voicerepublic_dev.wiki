@@ -35,9 +35,9 @@ Email (IMAP) is piece of cake.
 
 ### Setup calendar / contacts
 
-Server: voicerepublic.atmailcloud.com
-User: username given in atmailcloud admin interface
-Password: password given in atmailcloud admin interface
+ * Server: voicerepublic.atmailcloud.com
+ * User: username given in atmailcloud admin interface
+ * Password: password given in atmailcloud admin interface
 
 ### Initial users:
 
@@ -50,10 +50,8 @@ Password: password given in atmailcloud admin interface
 
     jss@voicerepublic.com, Jérôme, Sprenger Sèvegrand, yee6ooWo
 
-
 ### DNS Configuration
 
     @                        IN MX 10   mx-a.atmailcloud.com.
     @                        IN MX 20   mx-b.atmailcloud.com.
     webmail                  IN CNAME   web-a.atmailcloud.com.
-
