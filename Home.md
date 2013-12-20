@@ -1,6 +1,6 @@
-## KluuU Wiki
+## VoiceRepublic Wiki
 
-_This_ is the central place to document the KluuU system.
+_This_ is the central place to document the VoiceRepublic system.
 
 ### [[Accounts|Accounts]]
 ### [[Server Setup|Server-Setup]]
