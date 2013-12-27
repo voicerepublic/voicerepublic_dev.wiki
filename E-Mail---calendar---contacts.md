@@ -49,6 +49,8 @@ Email (IMAP) is piece of cake.
     patrick@voicerepublic.com, Patrick N., Frank, ietiey1D
     martin@voicerepublic.com, Martin, Meyer, daihai9N
     tobias@voicerepublic.com, Tobias, von Glenck, yooriPh3
+    reka@voicerepublic.com, Reka, Balogh, 7mw40pas
+
 
     jss@voicerepublic.com, Jérôme, Sprenger Sèvegrand, yee6ooWo
 
