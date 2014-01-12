@@ -2,6 +2,11 @@
 
 _This_ is the central place to document the VoiceRepublic system.
 
+## Project Management
+
+* [[Definition of done]]
+* [[Pivotal Story States]]
+
 ### [[Accounts|Accounts]]
 ### [[Server Setup|Server-Setup]]
 ### [[Groupware Setup|E-Mail---calendar---contacts]]
