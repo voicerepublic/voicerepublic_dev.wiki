@@ -6,6 +6,7 @@ _This_ is the central place to document the VoiceRepublic system.
 
 * [[Definition of done]]
 * [[Pivotal Story States]]
+* [[Development Strategy]]
 
 ### [[Accounts|Accounts]]
 ### [[Server Setup|Server-Setup]]
