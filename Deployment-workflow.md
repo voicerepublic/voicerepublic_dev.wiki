@@ -1,12 +1,10 @@
-Environments (Stock Rails)
---------------------------
+### Environments (Stock Rails)
 
  * Development
  * Test
  * Production
 
-Stages
-------
+### Stages
 
  * Staging - config/deploy/staging.rb
  * Live - config/deploy/live.rb
