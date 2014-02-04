@@ -29,9 +29,11 @@ Recordings are made into /home/rails/recordings in FLV format. They are then pos
 h3. Firewall
 
 # Faye
+
     iptables -A INPUT -p tcp --dport 9292 -j ACCEPT 
 
 # RTMP
+
     iptables -t filter -A OUTPUT -p tcp --dport 1935 -j ACCEPT
     iptables -t filter -A OUTPUT -p udp --dport 1935 -j ACCEPT
 
