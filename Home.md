@@ -10,6 +10,7 @@ _This_ is the central place to document the VoiceRepublic system.
 
 ### [[Development|Development]]
 ### [[Accounts|Accounts]]
+### [[Conference Features|Conference-Features]]
 ### [[Server Setup|Server-Setup]]
 ### [[Groupware Setup|E-Mail---calendar---contacts]]
 ### [[Flexible Rails Hosting|Flexible-Rails-Hosting]]
