@@ -21,3 +21,12 @@ By default do not run slow specs locally, unless explicitly requested by:
 
     zeus rspec --tag @slow:true spec
 
+
+## Localization
+
+We are using localeapp.com
+
+When a developer wants to introduce new keys to the system, he should create a new yml file (e.g. config/locales/en.munen.yml), introduce the keys there and then push them to localeapp.
+
+     RAILS_ENV=production localeapp push config/locales/en.munen.yml
+
