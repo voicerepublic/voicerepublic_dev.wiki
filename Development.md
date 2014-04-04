@@ -30,3 +30,14 @@ When a developer wants to introduce new keys to the system, he should create a n
 
      RAILS_ENV=production localeapp push config/locales/en.munen.yml
 
+
+## Exceptions
+
+We are using dynamic exceptions, as shown by Ryan Bates.
+
+http://railscasts.com/episodes/53-handling-exceptions-revised?view=asciicast
+
+If we need to have static exception pages(for example to be shown by Nginx), we can easily generate them like this:
+
+    curl localhost:3000/errors/404 > public/404.html
+
