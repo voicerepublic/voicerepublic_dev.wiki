@@ -12,6 +12,7 @@ _This_ is the central place to document the VoiceRepublic system.
 ### [[Accounts|Accounts]]
 ### [[Conference Features|Conference-Features]]
 ### [[Server Setup|Server-Setup]]
+### [[Security|Security]]
 ### [[Groupware Setup|E-Mail---calendar---contacts]]
 ### [[Flexible Rails Hosting|Flexible-Rails-Hosting]]
 ### [[Legacy Servers|Legacy-Servers]]
