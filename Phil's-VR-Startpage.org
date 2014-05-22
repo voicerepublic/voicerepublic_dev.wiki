@@ -1,15 +1,18 @@
 #+ATTR_HTML: :width 100%
 
-| Misc     | Codeing | Staging | Live |
-|----------+---------+---------+------|
-|          |         |         |      |
-| [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Accounts]] |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
-|          |         |         |      |
+| Misc          | Codeing    | Staging    | Live       |
+|---------------+------------+------------+------------|
+| [[https://github.com/munen/voicerepublic_dev][Code]]          | [[http://0.0.0.0:3000/][Site]]       | [[https://staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
+| [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Accounts]]      | [[http://0.0.0.0:3001/][BackOffice]] | [[https://staging.voicerepublic.com:444/][BackOffice]] | [[https://voicerepublic.com:444/][BackOffice]] |
+| [[https://basecamp.com/2519366/progress][Basecamp]]      | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
+| [[https://www.pivotaltracker.com/n/projects/927712][Pivotal]]       |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
+| [[https://console.aws.amazon.com/s3/home][S3]]            |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
+| [[https://dashboard.tawk.to/][TawkTo]]        |            |            |            |
+| [[https://basecamp.com/2519366/projects/4891729-voice-republic/todolists/15462473-bug-report][BugReports]]    |            |            |            |
+| [[http://blog.voicerepublic.com/wp-admin/edit.php][Blog]]          |            |            |            |
+| [[http://webmail.voicerepublic.com/index.php/mail][Webmail]]       |            |            |            |
+| [[http://errbit.voicerepublic.com/problems][Errbit]]        |            |            |            |
+| [[http://172.21.2.29:5000/webman/index.cgi][Backup]]        |            |            |            |
+| [[https://drive.google.com/folderview?id%3D0BwxGPCIUYkdtcDZtdlBPSi1PalE&usp%3Dsharing][TimeSheets]]    |            |            |            |
+| [[http://www.rocketpark.net/kalender][MeetingRoom]]   |            |            |            |
+| [[http://www.macromedia.com/support/documentation/en/flashplayer/help/settings_manager06.html][FlashSettings]] |            |            |            |
