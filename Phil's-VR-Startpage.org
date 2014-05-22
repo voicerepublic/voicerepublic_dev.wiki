@@ -7,6 +7,7 @@
 | [[https://basecamp.com/2519366/progress][Basecamp]]      | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
 | [[https://www.pivotaltracker.com/n/projects/927712][Pivotal]]       |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
 | [[https://console.aws.amazon.com/s3/home][S3]]            |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
+| [[https://staging.voicerepublic.com/cgi-bin/icinga/status.cgi?host%3Dall][Icinga]]        |            |            |            |
 | [[https://dashboard.tawk.to/][TawkTo]]        |            |            |            |
 | [[https://basecamp.com/2519366/projects/4891729-voice-republic/todolists/15462473-bug-report][BugReports]]    |            |            |            |
 | [[http://blog.voicerepublic.com/wp-admin/edit.php][Blog]]          |            |            |            |
