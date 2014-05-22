@@ -1,6 +1,6 @@
 #+ATTR_HTML: :width 100%
 
-| Misc          | Codeing    | Staging    | Live       |
+| Misc          | Coding     | Staging    | Live       |
 |---------------+------------+------------+------------|
 | [[https://github.com/munen/voicerepublic_dev][Code]]          | [[http://0.0.0.0:3000/][Site]]       | [[https://staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
 | [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Accounts]]      | [[http://0.0.0.0:3001/][BackOffice]] | [[https://staging.voicerepublic.com:444/][BackOffice]] | [[https://voicerepublic.com:444/][BackOffice]] |
