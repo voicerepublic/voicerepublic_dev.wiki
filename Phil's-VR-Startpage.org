@@ -1,1 +1,13 @@
-* hello
+| Misc     | Codeing | Staging | Live |
+|----------+---------+---------+------|
+|          |         |         |      |
+| [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Accounts]] |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
+|          |         |         |      |
