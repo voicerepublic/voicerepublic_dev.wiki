@@ -1,3 +1,5 @@
+#+ATTR_HTML: :width 100%
+
 | Misc     | Codeing | Staging | Live |
 |----------+---------+---------+------|
 |          |         |         |      |
