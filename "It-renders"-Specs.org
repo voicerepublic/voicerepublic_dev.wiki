@@ -1,9 +1,9 @@
-* Legend
+*** Legend
 
 - o = open
 - - = no spec required
 
-* Overview
+*** Overview
 
 | Controller           | index | new | create | show | edit | update | destroy |                                 |
 |----------------------+-------+-----+--------+------+------+--------+---------+---------------------------------|
