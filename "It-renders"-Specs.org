@@ -1,3 +1,10 @@
+* Legend
+
+- o = open
+- - = no spec required
+
+* Overview
+
 | Controller           | index | new | create | show | edit | update | destroy |                                 |
 |----------------------+-------+-----+--------+------+------+--------+---------+---------------------------------|
 | Api::Messages        | -     | -   | o      | -    | -    | -      | -       |                                 |
