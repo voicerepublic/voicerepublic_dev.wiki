@@ -1,7 +1,5 @@
 *** Legend
-
 **** Flags
-
 - ? = check pending
 - x = missing spec
 - . = no spec required
@@ -12,7 +10,6 @@
 - * = see 'non rest actions'
 
 **** Columns
-
 - (i)ndex
 - (n)ew
 - (s)how
@@ -20,11 +17,9 @@
 - (c)reate*
 - (u)pdate*
 - (d)estroy*
-
 (*) redirect after
 
 *** Overview
-
 | Controller           | i  | n  | s | e | c | u | d | non rest actions                                         |
 |----------------------+----+----+---+---+---+---+---+----------------------------------------------------------|
 | Api::Messages        | .  | .  | . | . | ? | . | . |                                                          |
@@ -37,7 +32,7 @@
 | LandingPage          | s  | !s | . | . | . | . | . |                                                          |
 | Participation        | ?  | .  | . | . | ? | . | ? |                                                          |
 | Search               | .  | .  | s | . | ? | . | . |                                                          |
-| Talks                | s  | !s | s | s | ? | ? | ? | featured(?), popular(?), live(?), recent(?), upcoming(?) |
+| Talks                | s  | !s | s | s | ? | ? | ? | featured(s), popular(s), live(s), recent(s), upcoming(?) |
 | Users                | !s | !p | s | s | ? | ? | ? |                                                          |
 | Users::Registrations | .  | ?  | . | . | ? | . | . |                                                          |
 | Users::Sessions      | .  | .  | . | . | ? | . | ? |                                                          |
