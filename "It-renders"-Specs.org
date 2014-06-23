@@ -1,0 +1,18 @@
+| Controller           | index | new | create | show | edit | update | destroy |                                 |
+|----------------------+-------+-----+--------+------+------+--------+---------+---------------------------------|
+| Api::Messages        | -     | -   | o      | -    | -    | -      | -       |                                 |
+| Api::SocialShares    | -     | -   | o      | -    | -    | -      | -       |                                 |
+| Api::Talks           | -     | -   | -      | -    | -    | o      | -       |                                 |
+| Api::Users           | o     | -   | -      | -    | -    | -      | -       |                                 |
+| CommentsC            | -     | -   | o      | -    | -    | -      | -       |                                 |
+| EmbedTalks           | -     | -   | -      | o    | -    | -      | -       |                                 |
+| Errors               | -     | -   | -      | o    | -    | -      | -       |                                 |
+| LandingPage          | o     | -   | -      | -    | -    | -      | -       |                                 |
+| Participation        | o     | -   | o      | -    | -    | -      | o       |                                 |
+| Search               | -     | -   | o      | o    | -    | -      | -       |                                 |
+| Talks                | o     | o   | o      | o    | o    | o      | o       | featured, popular, live, recent |
+| Users                | o     | o   | o      | o    | o    | o      | o       |                                 |
+| Users::Registrations | -     | o   | o      | -    | -    | -      | -       |                                 |
+| Users::Sessions      | -     | -   | o      | -    | -    | -      | o       |                                 |
+| Venues               | o     | o   | o      | o    | o    | o      | o       | tags                            |
+|                      |       |     |        |      |      |        |         |                                 |
