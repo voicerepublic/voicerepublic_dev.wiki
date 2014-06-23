@@ -5,7 +5,7 @@
 
 *** Overview
 
-| Controller           | index | new | create | show | edit | update | destroy |                                 |
+| Controller           | index | new | (create) | show | edit | (update) | (destroy) | non rest actions                                |
 |----------------------+-------+-----+--------+------+------+--------+---------+---------------------------------|
 | Api::Messages        | -     | -   | x      | -    | -    | -      | -       |                                 |
 | Api::SocialShares    | -     | -   | x      | -    | -    | -      | -       |                                 |
