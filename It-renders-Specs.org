@@ -6,6 +6,7 @@
 - s = success, spec present and green
 - f = failure, spec present and failing
 - p = pending, spec required and pending
+- ! = tests for the proper error
 
 *** Overview
 
@@ -18,11 +19,11 @@
 | CommentsC            | .     | .   | ?        | .    | .    | .        | .         |                                 |
 | EmbedTalks           | .     | .   | .        | ?    | .    | .        | .         |                                 |
 | Errors               | .     | .   | .        | ?    | .    | .        | .         |                                 |
-| LandingPage          | ?     | .   | .        | .    | .    | .        | .         |                                 |
+| LandingPage          | s     | !s  | .        | .    | .    | .        | .         |                                 |
 | Participation        | ?     | .   | ?        | .    | .    | .        | ?         |                                 |
 | Search               | .     | .   | ?        | ?    | .    | .        | .         |                                 |
-| Talks                | ?     | ?   | ?        | ?    | ?    | ?        | ?         | featured, popular, live, recent |
-| Users                | s     | p   | ?        | s    | s    | ?        | ?         |                                 |
+| Talks                | s     | !s  | ?        | s    | s    | ?        | ?         | featured, popular, live, recent |
+| Users                | !s    | !p  | ?        | s    | s    | ?        | ?         |                                 |
 | Users::Registrations | .     | ?   | ?        | .    | .    | .        | .         |                                 |
 | Users::Sessions      | .     | .   | ?        | .    | .    | .        | ?         |                                 |
 | Venues               | s     | s   | ?        | s    | s    | ?        | ?         | tags                            |
