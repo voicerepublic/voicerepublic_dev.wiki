@@ -10,21 +10,21 @@
 
 *** Overview
 
-| Controller           | index | new | (create) | show | edit | (update) | (destroy) | non rest actions                |
-|----------------------+-------+-----+----------+------+------+----------+-----------+---------------------------------|
-| Api::Messages        | .     | .   | ?        | .    | .    | .        | .         |                                 |
-| Api::SocialShares    | .     | .   | ?        | .    | .    | .        | .         |                                 |
-| Api::Talks           | .     | .   | .        | .    | .    | ?        | .         |                                 |
-| Api::Users           | ?     | .   | .        | .    | .    | .        | .         |                                 |
-| CommentsC            | .     | .   | ?        | .    | .    | .        | .         |                                 |
-| EmbedTalks           | .     | .   | .        | ?    | .    | .        | .         |                                 |
-| Errors               | .     | .   | .        | ?    | .    | .        | .         |                                 |
-| LandingPage          | s     | !s  | .        | .    | .    | .        | .         |                                 |
-| Participation        | ?     | .   | ?        | .    | .    | .        | ?         |                                 |
-| Search               | .     | .   | ?        | ?    | .    | .        | .         |                                 |
-| Talks                | s     | !s  | ?        | s    | s    | ?        | ?         | featured, popular, live, recent |
-| Users                | !s    | !p  | ?        | s    | s    | ?        | ?         |                                 |
-| Users::Registrations | .     | ?   | ?        | .    | .    | .        | .         |                                 |
-| Users::Sessions      | .     | .   | ?        | .    | .    | .        | ?         |                                 |
-| Venues               | s     | s   | ?        | s    | s    | ?        | ?         | tags                            |
-|                      |       |     |          |      |      |          |           |                                 |
+| Controller           | index | new | (create) | show | edit | (update) | (destroy) | non rest actions                                         |
+|----------------------+-------+-----+----------+------+------+----------+-----------+----------------------------------------------------------|
+| Api::Messages        | .     | .   | ?        | .    | .    | .        | .         |                                                          |
+| Api::SocialShares    | .     | .   | ?        | .    | .    | .        | .         |                                                          |
+| Api::Talks           | .     | .   | .        | .    | .    | ?        | .         |                                                          |
+| Api::Users           | ?     | .   | .        | .    | .    | .        | .         |                                                          |
+| Comments             | .     | .   | ?        | .    | .    | .        | .         |                                                          |
+| EmbedTalks           | .     | .   | .        | s    | .    | .        | .         |                                                          |
+| Errors               | .     | .   | .        | *    | .    | .        | .         | 403(s), 404(s), 500(s)                                   |
+| LandingPage          | s     | !s  | .        | .    | .    | .        | .         |                                                          |
+| Participation        | ?     | .   | ?        | .    | .    | .        | ?         |                                                          |
+| Search               | .     | .   | ?        | s    | .    | .        | .         |                                                          |
+| Talks                | s     | !s  | ?        | s    | s    | ?        | ?         | featured(?), popular(?), live(?), recent(?), upcoming(?) |
+| Users                | !s    | !p  | ?        | s    | s    | ?        | ?         |                                                          |
+| Users::Registrations | .     | ?   | ?        | .    | .    | .        | .         |                                                          |
+| Users::Sessions      | .     | .   | ?        | .    | .    | .        | ?         |                                                          |
+| Venues               | s     | s   | ?        | s    | s    | ?        | ?         | tags(?)                                                  |
+|                      |       |     |          |      |      |          |           |                                                          |
