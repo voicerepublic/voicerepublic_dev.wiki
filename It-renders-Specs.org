@@ -1,25 +1,29 @@
 *** Legend
 
-- x = missing spec/check
-- - = no spec required
+- ? = check pending
+- x = missing spec
+- . = no spec required
+- s = success, spec present and green
+- f = failure, spec present and failing
+- p = pending, spec required and pending
 
 *** Overview
 
-| Controller           | index | new | (create) | show | edit | (update) | (destroy) | non rest actions                                |
-|----------------------+-------+-----+--------+------+------+--------+---------+---------------------------------|
-| Api::Messages        | -     | -   | x      | -    | -    | -      | -       |                                 |
-| Api::SocialShares    | -     | -   | x      | -    | -    | -      | -       |                                 |
-| Api::Talks           | -     | -   | -      | -    | -    | x      | -       |                                 |
-| Api::Users           | x     | -   | -      | -    | -    | -      | -       |                                 |
-| CommentsC            | -     | -   | x      | -    | -    | -      | -       |                                 |
-| EmbedTalks           | -     | -   | -      | x    | -    | -      | -       |                                 |
-| Errors               | -     | -   | -      | x    | -    | -      | -       |                                 |
-| LandingPage          | x     | -   | -      | -    | -    | -      | -       |                                 |
-| Participation        | x     | -   | x      | -    | -    | -      | x       |                                 |
-| Search               | -     | -   | x      | x    | -    | -      | -       |                                 |
-| Talks                | x     | x   | x      | x    | x    | x      | x       | featured, popular, live, recent |
-| Users                | x     | x   | x      | x    | x    | x      | x       |                                 |
-| Users::Registrations | -     | x   | x      | -    | -    | -      | -       |                                 |
-| Users::Sessions      | -     | -   | x      | -    | -    | -      | x       |                                 |
-| Venues               | ok     | ok   | ok      | x    | ok    | x      | x       | tags                            |
-|                      |       |     |        |      |      |        |         |                                 |
+| Controller           | index | new | (create) | show | edit | (update) | (destroy) | non rest actions                |
+|----------------------+-------+-----+----------+------+------+----------+-----------+---------------------------------|
+| Api::Messages        | .     | .   | ?        | .    | .    | .        | .         |                                 |
+| Api::SocialShares    | .     | .   | ?        | .    | .    | .        | .         |                                 |
+| Api::Talks           | .     | .   | .        | .    | .    | ?        | .         |                                 |
+| Api::Users           | ?     | .   | .        | .    | .    | .        | .         |                                 |
+| CommentsC            | .     | .   | ?        | .    | .    | .        | .         |                                 |
+| EmbedTalks           | .     | .   | .        | ?    | .    | .        | .         |                                 |
+| Errors               | .     | .   | .        | ?    | .    | .        | .         |                                 |
+| LandingPage          | ?     | .   | .        | .    | .    | .        | .         |                                 |
+| Participation        | ?     | .   | ?        | .    | .    | .        | ?         |                                 |
+| Search               | .     | .   | ?        | ?    | .    | .        | .         |                                 |
+| Talks                | ?     | ?   | ?        | ?    | ?    | ?        | ?         | featured, popular, live, recent |
+| Users                | s     | p   | ?        | s    | s    | ?        | ?         |                                 |
+| Users::Registrations | .     | ?   | ?        | .    | .    | .        | .         |                                 |
+| Users::Sessions      | .     | .   | ?        | .    | .    | .        | ?         |                                 |
+| Venues               | s     | s   | ?        | s    | s    | ?        | ?         | tags                            |
+|                      |       |     |          |      |      |          |           |                                 |
