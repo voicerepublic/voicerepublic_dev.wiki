@@ -80,7 +80,18 @@ define service {
 
 # RTMP Statistics
 
-    http://kluuu.com:8080/statt
+1. Configure SSH for forwarding ports
+
+```
+Host vrs
+  HostName voicerepublic-staging.sky.ungleich.ch
+  User app
+  LocalForward 8080 localhost:8080
+```
+
+1. Visit RTMP Statistics in your browser
+
+    http://localhost:8080/stat
 
 
 # Monitoring of issues
