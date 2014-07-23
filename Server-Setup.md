@@ -30,45 +30,53 @@ To include a new check to Icinga, do the following:
   * local check (staging)
    * /etc/nagios-plugins/config/swap.cfg
 
-    # 'check_swap' command definition
-    define command{
-            command_name    check_swap
-            command_line    /usr/lib/nagios/plugins/check_swap -w '$ARG1$' -c '$ARG2$'
-            }
+```
+# 'check_swap' command definition
+define command{
+        command_name    check_swap
+        command_line    /usr/lib/nagios/plugins/check_swap -w '$ARG1$' -c '$ARG2$'
+        }
+```
 
   * remote check (live)
    * /etc/nagios-plugins/config/swap_ssh.cfg
 
-    # 'check_swap_ssh' command definition
-    define command{
-            command_name    check_swap_ssh
-            command_line    /usr/lib/nagios/plugins/check_by_ssh -H '$HOSTADDRESS$' -C "/usr/lib/nagios/plugins/check_swap -w '$ARG1$' -c '$ARG2$'"
-            }
+```
+# 'check_swap_ssh' command definition
+define command{
+        command_name    check_swap_ssh
+        command_line    /usr/lib/nagios/plugins/check_by_ssh -H '$HOSTADDRESS$' -C "/usr/lib/nagios/plugins/check_swap -w '$ARG1$' -c '$ARG2$'"
+        }
+```
 
 ### Execution
 
 * local check (staging)
   * /etc/icinga/objects/services_icinga.cfg
 
-    define service {
-            hostgroup_name debian-servers
-            service_description Swap
-            check_command check_swap
-            check_command           check_swap!75!40
-            use generic-service
-            notification_interval 0
-    }
+```
+define service {
+        hostgroup_name debian-servers
+        service_description Swap
+        check_command check_swap
+        check_command           check_swap!75!40
+        use generic-service
+        notification_interval 0
+}
+```
 
 * remote check (live)
   * /etc/nagios-plugins/config/voicerepublic.cfg
 
-    define service {
-            host_name       production
-            service_description Swap
-            check_command           check_swap_ssh!75!40
-            use generic-service
-            notification_interval 0
-    }
+```
+define service {
+        host_name       production
+        service_description Swap
+        check_command           check_swap_ssh!75!40
+        use generic-service
+        notification_interval 0
+}
+```
 
 # RTMP Statistics
 
