@@ -18,16 +18,16 @@
     Login:    tech@voicerepublic.com
     Password: sheeMie3
 
-## Design related stuff
+# Design related stuff
 
-### Fonts
+## Fonts
 
-#### webtype.com
+### webtype.com
 
     user: tech@voicerepublic.com
     pass: Kj>WPf)MX9Hp9qE8z.
 
-#### fontastic.me (vr-icons)
+### fontastic.me (vr-icons)
 
     user: tech@voicerepublic.com
     pw: yz8YIKLFZCv3
