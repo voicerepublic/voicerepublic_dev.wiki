@@ -9,7 +9,8 @@
 |         |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
 
 - [[https://voicerepublic.slack.com/messages/voicerepublic/][Slack]]
-- [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][Accounts]]
+- [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]]
+- [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Less secret Accounts]]
 - [[https://basecamp.com/2519366/progress][Basecamp]]
 - [[https://www.pivotaltracker.com/n/projects/927712][Pivotal]]
 - [[https://console.aws.amazon.com/s3/home][S3]]
