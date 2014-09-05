@@ -1,16 +1,6 @@
-# Staging
+# Accounts for everyone
 
-    URL:      https://staging.voicerepublic.com
-    Login:    staging
-    Password: oph5lohb
-
-    # htpasswd -cb /home/app/.htpasswd staging oph5lohb
-
-# Backoffice Staging
-
-    URL:      https://staging.voicerepublic.com:444/
-    Login:    tech@voicerepublic.com
-    Password: sheeMie3
+    URL: https://basecamp.com/2519366/projects/4891729/documents/5908462
 
 # Backoffice Live
 
