@@ -2,6 +2,8 @@
 
 _This_ is the central place to document the VoiceRepublic system.
 
+Please see also https://basecamp.com/2519366/projects/4891729/documents/5908462 for additional account documentation.
+
 ## Project Management
 
 * [[Definition of done]]
