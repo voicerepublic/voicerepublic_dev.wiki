@@ -10,9 +10,9 @@
 
 ** Accounts
 
-- [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]]
-- [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Less secret Accounts]]
-- [[https://basecamp.com/2519366/projects/4891729/documents/5908462][Least secret Accounts]]
+- [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]] (Bitbucket)
+- [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Less secret Accounts]] (Github)
+- [[https://basecamp.com/2519366/projects/4891729/documents/5908462][Least secret Accounts]] (Basecamp)
 
 ** Misc
 
