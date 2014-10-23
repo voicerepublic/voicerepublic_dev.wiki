@@ -1,3 +1,11 @@
+Tools:
+[[https://voicerepublic.slack.com/messages/voicerepublic/][Slack]] |
+[[https://www.pivotaltracker.com/n/projects/927712][Pivotal]] |
+[[https://basecamp.com/2519366/progress][Basecamp]] |
+[[http://errbit.voicerepublic.com/problems][Errbit]] |
+[[https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a46754662w77852140p80485355/][Google Analytics]]
+
+Code:
 [[/munen/fidelity][fidelity]] |
 [[/munen/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]]
@@ -20,17 +28,12 @@
 
 ** Misc
 
-- [[https://voicerepublic.slack.com/messages/voicerepublic/][Slack]]
-- [[https://basecamp.com/2519366/progress][Basecamp]]
-- [[https://www.pivotaltracker.com/n/projects/927712][Pivotal]]
 - [[https://console.aws.amazon.com/s3/home][S3]]
 - [[https://staging.voicerepublic.com/cgi-bin/icinga/status.cgi?host%3Dall][Icinga]]
 - [[https://dashboard.tawk.to/][TawkTo]]
 - [[https://basecamp.com/2519366/projects/4891729-voice-republic/todolists/15462473-bug-report][BugReports]]
 - [[http://blog.voicerepublic.com/wp-admin/edit.php][Blog]]
 - [[http://webmail.voicerepublic.com/index.php/mail][Webmail]]
-- [[http://errbit.voicerepublic.com/problems][Errbit]]
 - [[http://172.21.2.29:5000/webman/index.cgi][Backup]]
 - [[http://www.macromedia.com/support/documentation/en/flashplayer/help/settings_manager06.html][FlashSettings]]
-- [[https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a46754662w77852140p80485355/][Google Analytics]]
 - [[https://drive.google.com/folderview?id=0BwxGPCIUYkdtcDZtdlBPSi1PalE&usp=sharing][Time Sheets]]
