@@ -1,3 +1,7 @@
+[[/munen/fidelity][fidelity]]
+[[/munen/voicerepublic_dot_cdist][voicerepublic_dot_cdist]]
+[[/munen/voicerepublic_private][voicerepublic_private]]
+
 #+ATTR_HTML: :width 100%
 
 | Code    | Dev     | Staging    | Live       |
