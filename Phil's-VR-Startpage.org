@@ -1,6 +1,6 @@
 [[/munen/fidelity][fidelity]] |
-[[/munen/voicerepublic_dot_cdist][voicerepublic_dot_cdist]] |
-[[/munen/voicerepublic_private][voicerepublic_private]]
+[[/munen/voicerepublic_dot_cdist][dot_cdist]] |
+[[/munen/voicerepublic_private][private]]
 
 #+ATTR_HTML: :width 100%
 
