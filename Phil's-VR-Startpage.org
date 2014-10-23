@@ -5,11 +5,6 @@ Tools:
 [[http://errbit.voicerepublic.com/problems][Errbit]] |
 [[https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a46754662w77852140p80485355/][Google Analytics]]
 
-Code:
-[[/munen/fidelity][fidelity]] |
-[[/munen/voicerepublic_dot_cdist][dot_cdist]] |
-[[/munen/voicerepublic_private][private]]
-
 #+ATTR_HTML: :width 100%
 
 | Code    | Dev     | Staging    | Live       |
@@ -19,6 +14,11 @@ Code:
 |         | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
 |         |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
 |         |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
+
+More Code:
+[[/munen/fidelity][fidelity]] |
+[[/munen/voicerepublic_dot_cdist][dot_cdist]] |
+[[/munen/voicerepublic_private][private]]
 
 ** Accounts
 
