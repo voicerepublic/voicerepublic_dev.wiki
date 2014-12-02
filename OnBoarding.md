@@ -2,7 +2,8 @@ Welcome Dibran
 
 My name is phil, I'm the one who most recently onboarded with VoiceRepublic.
 
-1. This page strives to document the onboarding process of VoiceRepublic. If you find that reality differs from what is described here, please do not adapt reality to this document (!), instead **adapt this document to reality**.
+This page strives to document the onboarding process of VoiceRepublic. If you find that reality differs from what is described here, please do not adapt reality to this document (!), instead **adapt this document to reality**.
+
 1. If you have **any questions please consult me**.
 1. Setup development environment.
   1. Get the image (URL?)
