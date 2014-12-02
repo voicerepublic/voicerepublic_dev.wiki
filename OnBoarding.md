@@ -13,9 +13,9 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
 1. Get accounts/access to **tooling** (by our Tool Master Munen)
   1. Email
   1. Github (You should already have that, otherwise you should be able to read this document.)
-  1. Pivotal
+  1. [Pivotal](https://www.pivotaltracker.com/n/projects/927712)
   1. Basecamp
-  1. [Slack](https://voicerepublic.slack.com/) (You can sign up yourself, with your vr email address.)
+  1. [Slack](https://voicerepublic.slack.com/) (You can sign up yourself, with your VR email address.)
   1. Errbit (optional)
   1. Dropbox (optional)
 1. Receive more introductions
