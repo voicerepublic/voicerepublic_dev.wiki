@@ -33,3 +33,8 @@ The code should offer support for the following browsers:
 * Firefox (Latest Stable Build)
 * Internet Explorer 10.0
 * Internet Explorer 9.0
+
+You'll find the list of supported browsers in the sections `supported_browsers` in
+
+https://github.com/munen/voicerepublic_dev/blob/integration/config/settings.yml
+
