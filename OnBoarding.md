@@ -1,6 +1,6 @@
-Welcome Dibran
+Welcome _Dibran_
 
-My name is phil, I'm the one who most recently onboarded with VoiceRepublic.
+My name is _phil_, I'm the one who most recently onboarded with VoiceRepublic.
 
 This page strives to document the onboarding process of VoiceRepublic. If you find that reality differs from what is described here, please do not adapt reality to this document (!), instead **adapt this document to reality**.
 
