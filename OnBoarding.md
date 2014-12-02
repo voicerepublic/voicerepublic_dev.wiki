@@ -14,7 +14,7 @@ My name is phil, I'm the one who most recently on boarded with VoiceRepublic.
   1. Github
   1. Pivotal
   1. Basecamp
-  1. Slack
+  1. [Slack](https://voicerepublic.slack.com/) (You can sign up yourself, with your vr email address.)
   1. Errbit (optional)
   1. Dropbox (optional)
 1. Receive introductions
