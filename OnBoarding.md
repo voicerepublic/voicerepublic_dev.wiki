@@ -19,7 +19,7 @@ My name is phil, I'm the one who most recently on boarded with VoiceRepublic.
   1. Dropbox (optional)
 1. Receive introductions
   1. Scrum
-1. Get a peace of seating furniture which suits your needs. If there is nothing around, we'll have to buy something. This is a good starting point [[Tradinzone Occasions Stuehle][http://www.tradingzone.ch/shop/index.html#!{%22filter%22%3A{%22type%22%3A%22236%22}}]]
+1. Get a peace of seating furniture which suits your needs. If there is nothing around, we'll have to buy something. This is a good starting point [Tradinzone Occasions Stuehle](http://www.tradingzone.ch/shop/index.html#!{%22filter%22%3A{%22type%22%3A%22236%22}})
 1. Last but not least, and nevertheless important, make yourself a TODO to set this document up for next new employee. So make any adjustments that you find need corrections and change the names.
 
 Again a warm welcome and
