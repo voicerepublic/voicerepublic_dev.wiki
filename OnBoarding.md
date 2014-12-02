@@ -1,12 +1,12 @@
 Welcome Dibran
 
-My name is phil, I'm the one who most recently on boarded with VoiceRepublic.
+My name is phil, I'm the one who most recently onboarded with VoiceRepublic.
 
 1. This page strives to document the onboarding process of VoiceRepublic. If you find that reality differs from what is described here, please do not adapt reality to this document (!), instead adapt this document to reality.
 1. If you have any questions please consult me.
 1. Setup development environment.
   1. Get the image (URL?)
-  1. Receive Introduction to the setup (by our "Hit the Ground Running" facilitator Munen)
+  1. Receive Introduction to the dev setup (by our "Hit the Ground Running" facilitator Munen)
   1. Mandatory configurations (git ident, ssh key)
   1. Optional configurations (window manager, ide, mounts)
 1. Get accounts/access to tooling (by our Tool Master Munen)
@@ -19,11 +19,12 @@ My name is phil, I'm the one who most recently on boarded with VoiceRepublic.
   1. Dropbox (optional)
 1. Receive introductions
   1. Scrum
-1. Get a peace of seating furniture which suits your needs. If there is nothing around, we'll have to buy something. This is a good starting point [Tradinzone Occasions Stuehle](http://www.tradingzone.ch/shop/index.html#!{%22filter%22%3A{%22type%22%3A%22236%22}})
+1. Get a piece of seating furniture which suits your needs. If there is nothing around, we'll have to buy something. This is a good starting point [Tradinzone Occasions Stuehle](http://www.tradingzone.ch/shop/index.html#!{%22filter%22%3A{%22type%22%3A%22236%22}})
+1. Make your very first deploy to staging, then celebrate.
+1. Have a coffee or tea with everyone in the office, exclusively, meaning one at a time.
 1. Last but not least, and nevertheless important, make yourself a TODO to set this document up for next new employee. So make any adjustments that you find need corrections and change the names.
 
-Again a warm welcome and
-let's rock!
+Again a warm welcome and LET'S ROCK!
 
 
 
