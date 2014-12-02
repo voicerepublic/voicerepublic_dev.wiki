@@ -9,8 +9,8 @@ Tools:
 
 | Code    | Dev     | Staging    | Live       |
 |---------+------------+------------+------------|
-| [[https://github.com/munen/voicerepublic_dev][Site]]    | [[http://0.0.0.0:3000/][Site]]       | [[https://staging:oph5lohb@staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
-| [[https://github.com/munen/voicerepublic_backoffice][BackOffice]] | [[http://0.0.0.0:3001/][BackOffice]] | [[https://staging.voicerepublic.com:444/][BackOffice]] | [[https://voicerepublic.com:444/][BackOffice]] |
+| [[https://github.com/munen/voicerepublic_dev][Site]]    | [[http://localhost:3000/][Site]]       | [[https://staging:oph5lohb@staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
+| [[https://github.com/munen/voicerepublic_backoffice][BackOffice]] | [[http://localhost:3001/][BackOffice]] | [[https://staging.voicerepublic.com:444/][BackOffice]] | [[https://voicerepublic.com:444/][BackOffice]] |
 |         | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
 |         |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
 |         |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
