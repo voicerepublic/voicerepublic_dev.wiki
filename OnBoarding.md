@@ -19,6 +19,7 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
   1. Errbit (optional)
   1. Dropbox (optional)
 1. Receive more introductions
+  1. Read [[Definition of done]] and [[Pivotal Story States]]
   1. Scrum
   1. Communications
 1. Get a piece of **seating furniture** which suits your needs. If there is nothing around, we'll have to buy something. This is a good starting point [Tradinzone Occasions Stuehle](http://www.tradingzone.ch/shop/index.html#!{%22filter%22%3A{%22type%22%3A%22236%22}})
