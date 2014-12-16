@@ -10,6 +10,7 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
   1. Receive Introduction to the dev setup (by our "Hit the Ground Running" facilitator Munen)
   1. Mandatory configurations (git ident, ssh key)
   1. Optional configurations (window manager, ide, mounts)
+     * https://wiki.debian.org/Keyboard
 1. Get accounts/access to **tooling** (by our Tool Master Munen)
   1. Email
   1. Github (You should already have that, otherwise you should be able to read this document.)
