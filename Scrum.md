@@ -18,7 +18,7 @@ expierenced in the workshop we took part in at Jazoon 2013.
 
 ### What is Scrum?
 
-(insert typical Scrum diagram here)
+![scrum diagram](images/scrum.png)
 
 The main components of Scrum Framework are:
 
