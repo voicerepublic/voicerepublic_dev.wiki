@@ -19,4 +19,4 @@
 * Auf live scheint aber alles ok
 * Er kuemmert sich drum und meldet sich wieder
 
-* 20:21 Uhr https://voicerepublic.com/ Bad Gateway
+* 20:21 Uhr https://voicerepublic.com/ Bad Gateway (due to reboot?)
