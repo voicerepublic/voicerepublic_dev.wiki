@@ -19,4 +19,6 @@
 * Auf live scheint aber alles ok
 * Er kuemmert sich drum und meldet sich wieder
 
+
 * 10:21 Uhr https://voicerepublic.com/ Bad Gateway (due to reboot?)
+* 10:24 Uhr online
