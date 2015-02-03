@@ -12,11 +12,11 @@
 ### 2015-02-03 Offline
 
 * 10:14 Uhr, unter Nummer 2 Nico erreicht
-* Mitgeteilt dass wir offline sind.
-* Nico war sich dessen nicht bewusst.
+* Mitgeteilt dass wir offline sind
+* Nico war sich dessen nicht bewusst
 * auf http, https timeouts
 * ssh nur auf live und unzuverlaessig, ansonsten timeouts
-* Auf live scheint aber alles ok.
-* Er kuemmert sich drum und meldet sich wieder.
+* Auf live scheint aber alles ok
+* Er kuemmert sich drum und meldet sich wieder
 
 * 20:21 Uhr https://voicerepublic.com/ Bad Gateway
