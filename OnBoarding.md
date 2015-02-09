@@ -26,7 +26,7 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
 1. Get a piece of **seating furniture** which suits your needs. If there is nothing around, we'll have to buy something. This is a good starting point [Tradinzone Occasions Stuehle](http://www.tradingzone.ch/shop/index.html#!{%22filter%22%3A{%22type%22%3A%22236%22}})
 1. Make **your very first deploy** to staging, then celebrate.
 1. **Have a coffee** or tea with everyone in the office, exclusively, meaning one at a time.
-1. Last but not least, and nevertheless important, make yourself a TODO to **set this document up for next** new employee. So make any adjustments that you find need corrections and change the names.
+1. Last but not least, and nevertheless important, make yourself a TODO to **set this document up for the next** new employee. So make any adjustments that you find need corrections and change the names.
 
 Again a warm welcome and LET'S ROCK!
 
