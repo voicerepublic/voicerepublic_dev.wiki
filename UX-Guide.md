@@ -1,6 +1,6 @@
-### Markup should require minimal styling hints.
+### "hello world" should be easy
 
-This means in the current setup all content is by default way above the so called actionbar outside of the visible view and headlines are by default white on a very bright background. So to make a "hello world" page one will either need to find out which classes to set or to write his own to make the "hello world" visible in the first place. This is a no go.
+In other words markup should require minimal styling hints. What's wrong with the current setup: In the current setup all content is by default way above the so called 'actionbar' outside of the visible view and headlines are by default white on a very bright background. So to make a "hello world" page one will either need to find out which classes to set or to write his own to make the "hello world" visible in the first place. This is a no go.
 
 ### Labels go on top of the form field
 
