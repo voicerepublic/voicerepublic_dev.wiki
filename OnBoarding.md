@@ -15,7 +15,7 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
   1. Email
   1. Github (You should already have that, otherwise you should be able to read this document.)
   1. [Pivotal](https://www.pivotaltracker.com/n/projects/927712)
-  1. --Basecamp--
+  1. Basecamp (obsolete!)
   1. [Slack](https://voicerepublic.slack.com/) (You can sign up yourself, with your VR email address.)
   1. Errbit (optional)
   1. Dropbox (optional)
