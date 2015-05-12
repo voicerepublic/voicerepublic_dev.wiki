@@ -19,6 +19,8 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
   1. [Slack](https://voicerepublic.slack.com/) (You can sign up yourself, with your VR email address.)
   1. Errbit (optional)
   1. Dropbox (optional)
+  1. TawkTo
+  1. VR BackOffice
 1. Receive more introductions
   1. Read [[Definition of done]] and [[Pivotal Story States]]
   1. Scrum
