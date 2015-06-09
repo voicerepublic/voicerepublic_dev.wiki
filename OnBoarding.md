@@ -12,13 +12,16 @@ This page strives to document the onboarding process of VoiceRepublic. If you fi
   1. Optional configurations (window manager, ide, mounts)
      * https://wiki.debian.org/Keyboard
 1. Get accounts/access to **tooling** (by our Tool Master Munen)
-  1. Email
+  1. Email: AtMailCloud
   1. Github (You should already have that, otherwise you should be able to read this document.)
   1. [Pivotal](https://www.pivotaltracker.com/n/projects/927712)
-  1. Basecamp
   1. [Slack](https://voicerepublic.slack.com/) (You can sign up yourself, with your VR email address.)
-  1. Errbit (optional)
+  1. [Errbit](https://errbit.voicerepublic.com) (optional)
   1. Dropbox (optional)
+  1. [TawkTo](https://dashboard.tawk.to/)
+  1. VR BackOffice
+    - Staging: https://staging.voicerepublic.com:444/
+    - Live: https://voicerepublic.com:444/
 1. Receive more introductions
   1. Read [[Definition of done]] and [[Pivotal Story States]]
   1. Scrum
