@@ -7,13 +7,13 @@ Tools:
 
 #+ATTR_HTML: :width 100%
 
-| Code    | Dev     | Staging    | Live       |
-|---------+------------+------------+------------|
-| [[https://github.com/munen/voicerepublic_dev][Site]]    | [[http://localhost:3000/][Site]]       | [[https://staging:oph5lohb@staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
+| Code       | Dev        | Staging    | Live       |
+|------------+------------+------------+------------|
+| [[https://github.com/munen/voicerepublic_dev][Site]]       | [[http://localhost:3000/][Site]]       | [[https://staging:oph5lohb@staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
 | [[https://github.com/munen/voicerepublic_backoffice][BackOffice]] | [[http://localhost:3001/][BackOffice]] | [[https://staging.voicerepublic.com:444/][BackOffice]] | [[https://voicerepublic.com:444/][BackOffice]] |
-|         | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
-|         |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
-|         |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
+|            | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
+|            |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
+|            |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
 
 More Repos:
 [[/munen/fidelity][fidelity]] |
@@ -25,10 +25,11 @@ More Repos:
 
 - [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]] (Bitbucket, CTO only)
 - [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Less secret Accounts]] (Github, Developers)
-- [[https://basecamp.com/2519366/projects/4891729/documents/5908462][Least secret Accounts]] (Basecamp, Everyone with Access to Internal)
+- [[https://staging.voicerepublic.com/system/basecamp_archive/internal/documents/5908462.html][Least secret Accounts]] (Basecamp export on Google Drive, Everyone)
 
 ** Misc
 
+- [[
 - [[https://console.aws.amazon.com/s3/home][S3]]
 - [[https://staging.voicerepublic.com/cgi-bin/icinga/status.cgi?host%3Dall][Icinga]]
 - [[https://dashboard.tawk.to/][TawkTo]]
