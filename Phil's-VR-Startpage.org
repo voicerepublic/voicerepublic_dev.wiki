@@ -1,7 +1,7 @@
 Tools:
 [[https://voicerepublic.slack.com/messages/voicerepublic/][Slack]] |
 [[https://www.pivotaltracker.com/n/projects/927712][Pivotal]] |
-[[https://basecamp.com/2519366/progress][Basecamp]] |
+[[https://www.pivotaltracker.com/n/workspaces/188312][Pivotal Multi]] |
 [[http://errbit.voicerepublic.com/problems][Errbit]] |
 [[https://www.google.com/analytics/web/?hl=en#report/visitors-overview/a46754662w77852140p80485355/][Google Analytics]]
 
@@ -14,12 +14,15 @@ Tools:
 |            | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
 |            |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
 |            |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
+|            | [[http://localhost:55672/][RabbitMQ]]   | [[http://localhost:55673/][RabbitMQ]]   | [[http://localhost:55674/][RabbitMQ]]   |
 
 More Repos:
 [[/munen/fidelity][fidelity]] |
 [[/munen/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]] |
-[[/munen/voicerepublic_mobile][mobile]]
+[[/munen/voicerepublic_mobile][mobile]] |
+[[https://github.com/branch14/trickery][trickery]] |
+[[https://github.com/branch14/bumpy-bridge][bumpy-bridge]]
 
 ** Accounts
 
@@ -29,7 +32,6 @@ More Repos:
 
 ** Misc
 
-- [[
 - [[https://console.aws.amazon.com/s3/home][S3]]
 - [[https://staging.voicerepublic.com/cgi-bin/icinga/status.cgi?host%3Dall][Icinga]]
 - [[https://dashboard.tawk.to/][TawkTo]]
