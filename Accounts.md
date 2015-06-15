@@ -1,6 +1,6 @@
 # Accounts for everyone
 
-[[Basecamp Export][https://staging.voicerepublic.com/system/basecamp_archive/internal/documents/5908462.html]]
+[Basecamp Export](https://staging.voicerepublic.com/system/basecamp_archive/internal/documents/5908462.html)
 
 # Office Wifi "stream it or die"
 
