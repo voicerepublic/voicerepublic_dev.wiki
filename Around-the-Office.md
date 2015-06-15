@@ -9,3 +9,7 @@
     9 Patrick, Essence Film Typ, Dominik, Spresa
 
 Patrick besorgt 3 neue Schlüssel.
+
+## Wifi
+
+See [[Accounts]].
