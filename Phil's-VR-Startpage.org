@@ -20,9 +20,7 @@ More Repos:
 [[/munen/fidelity][fidelity]] |
 [[/munen/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]] |
-[[/munen/voicerepublic_mobile][mobile]] |
-[[https://github.com/branch14/trickery][trickery]] |
-[[https://github.com/branch14/bumpy-bridge][bumpy-bridge]]
+[[/munen/voicerepublic_mobile][mobile]]
 
 Open Source:
 [[/branch14/auphonic][auphonic]] |
