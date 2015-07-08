@@ -24,6 +24,13 @@ More Repos:
 [[https://github.com/branch14/trickery][trickery]] |
 [[https://github.com/branch14/bumpy-bridge][bumpy-bridge]]
 
+Open Source:
+[[/branch14/auphonic][auphonic]] |
+[[/branch14/clarifyio][clarifyio]] |
+[[/branch14/trickery][trickery]] |
+[[/branch14/bumpy-bridge][bumpy_bridge]] |
+[[/munen/pdfjs_component][pdfjs_component]]
+
 ** Accounts
 
 - [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]] (Bitbucket, CTO only)
