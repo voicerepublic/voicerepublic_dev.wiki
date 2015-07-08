@@ -11,10 +11,10 @@ Tools:
 |------------+------------+------------+------------|
 | [[https://github.com/munen/voicerepublic_dev/pulls][Site]]       | [[http://localhost:3000/][Site]]       | [[https://staging:oph5lohb@staging.voicerepublic.com/][Site]]       | [[https://voicerepublic.com/][Site]]       |
 | [[https://github.com/munen/voicerepublic_backoffice/pulls][BackOffice]] | [[http://localhost:3001/][BackOffice]] | [[https://staging.voicerepublic.com:444/][BackOffice]] | [[https://voicerepublic.com:444/][BackOffice]] |
-|            | [[http://localhost:8080/stat][RTMP]]       | [[http://localhost:8081/stat][RTMP]]       | [[http://localhost:8082/stat][RTMP]]       |
+|            | [[http://localhost:8080/stat][RTMP (8080)]]       | [[http://localhost:8081/stat][RTMP (8081)]]       | [[http://localhost:8082/stat][RTMP (8082)]]       |
 |            |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
-|            |            | [[http://localhost:2812/][Monit]]      | [[http://localhost:2813/][Monit]]      |
-|            | [[http://localhost:55672/][RabbitMQ]]   | [[http://localhost:55673/][RabbitMQ]]   | [[http://localhost:55674/][RabbitMQ]]   |
+|            |            | [[http://localhost:2812/][Monit (2812)]]      | [[http://localhost:2813/][Monit (2813)]]      |
+|            | [[http://localhost:55672/][RabbitMQ (55672)]]   | [[http://localhost:55673/][RabbitMQ (55673)]]   | [[http://localhost:55674/][RabbitMQ (55674)]]   |
 
 More Repos:
 [[/munen/fidelity][fidelity]] |
