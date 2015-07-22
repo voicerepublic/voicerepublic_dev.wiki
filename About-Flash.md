@@ -18,8 +18,8 @@ Run
 
 ### List all codec of avconv
 
-    avconv -codecs                                                                      
-                                                                                        
+    avconv -codecs
+                                                                      
 #### Here are the relevant parts
 
     avconv version 0.8.13-6:0.8.13-1, Copyright (c) 2000-2014 the Libav developers
