@@ -1,5 +1,3 @@
-# About Flash
-
 This page is VR's knowledge base on Flash.
 
 ## How to Compile Flash
