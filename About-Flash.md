@@ -12,7 +12,7 @@ Run
 
     rake build:flash
 
-## `avconv` & Flash
+## avconv & Flash
 
 ### List all codec of avconv
 
