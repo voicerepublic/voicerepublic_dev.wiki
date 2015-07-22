@@ -1,5 +1,11 @@
 This page is VR's knowledge base on Flash.
 
+## Developing Flash
+
+When developing Flash it is helpful to install Adobe's Flash Debug Player, which is rather difficult in Linux, but supposed to be pretty easy on Mac!
+
+https://www.adobe.com/support/flashplayer/downloads.html
+
 ## How to Compile Flash
 
 Install Flex
