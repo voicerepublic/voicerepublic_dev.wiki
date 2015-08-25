@@ -20,15 +20,15 @@ More Repos:
 [[/munen/fidelity][fidelity]] |
 [[/munen/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]] |
-[[/munen/voicerepublic_mobile][mobile]] |
-[[/voicerepublic/vr_api_specs][vr_api_specs]]
+[[/munen/voicerepublic_mobile][mobile]]
 
 Open Source:
 [[/branch14/auphonic][auphonic]] |
 [[/branch14/clarifyio][clarifyio]] |
 [[/branch14/trickery][trickery]] |
 [[/branch14/bumpy-bridge][bumpy_bridge]] |
-[[/munen/pdfjs_component][pdfjs_component]]
+[[/munen/pdfjs_component][pdfjs_component]] |
+[[/voicerepublic/vr_api_specs][vr_api_specs]]
 
 ** Accounts
 
