@@ -25,7 +25,7 @@ or resp.
 
 The repo has been cloned to `staging:~/vr_api_specs`. From there it is executed twice a day via a cronjob.
 
-    0 7,19 * * * bash -l -c 'run_rspec'
+    0 7,19 * * * bash -l -c '~/bin/run_rspec'
 
 The script `run_rspec` is located in `~/bin`. It's a hack and it has the token for Slack hardcoded.
 
