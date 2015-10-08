@@ -35,7 +35,7 @@ More Repos:
 
 - [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]] (Bitbucket, CTO only)
 - [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Less secret Accounts]] (Github, Developers)
-- [[https://www.dropbox.com/home/voicerepublic_public/accounts?preview=Accounts.txt][Least secret Accounts]]
+- [[https://www.dropbox.com/home/voicerepublic_public/accounts?preview=Accounts.txt][Least secret Accounts]] (Dropbox, All of VR)
 
 ** Misc
 
