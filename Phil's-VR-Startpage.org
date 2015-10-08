@@ -35,8 +35,7 @@ More Repos:
 
 - [[https://bitbucket.org/voicerepublic/cto-only/wiki/Accounts][More secret Accounts]] (Bitbucket, CTO only)
 - [[https://github.com/munen/voicerepublic_dev/wiki/Accounts][Less secret Accounts]] (Github, Developers)
-- [[https://staging.voicerepublic.com/system/basecamp_archive/internal/documents/5908462.html][Least secret Accounts]] (Basecamp export on Google Drive, Everyone)
-- [[https://docs.google.com/document/d/1IMtvPTyt8xOPO2Pc_dERscOzEryQyHPllj0TLxXPWFU/edit][Least secret Accounts II]]
+- [[https://www.dropbox.com/home/voicerepublic_public/accounts?preview=Accounts.txt][Least secret Accounts]]
 
 ** Misc
 
