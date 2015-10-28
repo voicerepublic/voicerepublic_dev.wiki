@@ -1,6 +1,10 @@
 # Tooling (for the whole Team)
 
-[This page as PDF.](./Tooling-for-the-whole-Team.pdf)
+Disclaimer: Please ignore this disclaimer, if you read this document
+as PDF or in hard copy. The table further down is not displayed
+correctly if displayed by Github. Hence there is a PDF version of this
+page:
+[Click here to download the PDF.](./Tooling-for-the-whole-Team.pdf)
 
 ## Projects
 
@@ -22,9 +26,9 @@ All of these projects are available on (at least)
 The public site is as the names says the customer facing product of
 Voice Republic.
 
-Staging: http://staging.voicerepublic.com/
+Staging: [http://staging.voicerepublic.com/](http://staging.voicerepublic.com/)
 
-Live: http://voicerepublic.com/
+Live: [http://voicerepublic.com/](http://voicerepublic.com/)
 
 ### Back Office
 
@@ -44,9 +48,9 @@ Main features include:
 * Browse Business Metrics
 * ...
 
-Staging: [https://staging.voicerepublic.com:444/]
+Staging: [https://staging.voicerepublic.com:444/](https://staging.voicerepublic.com:444/)
 
-Live: [[https://voicerepublic.com:444/]]
+Live: [https://voicerepublic.com:444/](https://voicerepublic.com:444/)
 
 ### Mobile App
 
@@ -57,11 +61,11 @@ mobile app.
 
 #### Live
 
-TODO post urls to stores here
+_TODO post urls to stores here_
 
 ## Tools
 
-VR uses lots of external Tools
+VR uses lots of external Tools (in alphabetical order)
 
 Name              Purpose                           Groups
 ----------------- --------------------------------- -------------------------
@@ -111,13 +115,13 @@ You can sign up yourself with your '@voicerepublic.com' email address.
 To get started, signup and look through the channel descriptions to
 see what the channels are used for.
 
-http://voicerepublic.slack.com
+[http://voicerepublic.slack.com/](http://voicerepublic.slack.com/)
 
 ### Tawk.to
 
 You have to be invited to use Tawk.to.
 
-https://dashboard.tawk.to/
+[https://dashboard.tawk.to/](https://dashboard.tawk.to/)
 
 ### Testfairy
 
