@@ -1,4 +1,6 @@
-# Tooling (for the whole Team)
+---
+Tooling (for the whole Team)
+---
 
 Disclaimer: Please ignore this disclaimer, if you read this document
 as PDF or in hard copy. The table further down is not displayed
@@ -6,7 +8,7 @@ correctly if displayed by Github. Hence there is a PDF version of this
 page:
 [Click here to download the PDF.](./Tooling-for-the-whole-Team.pdf)
 
-## Projects
+# Projects
 
 VR runs 3 projects:
 
@@ -21,7 +23,7 @@ All of these projects are available on (at least)
 * Staging (Sandbox for Testing & Demo)
 * Development (on a developer's system)
 
-### Public Site
+## Public Site
 
 The public site is as the names says the customer facing product of
 Voice Republic.
@@ -30,7 +32,7 @@ Staging: [http://staging.voicerepublic.com/](http://staging.voicerepublic.com/)
 
 Live: [http://voicerepublic.com/](http://voicerepublic.com/)
 
-### Back Office
+## Back Office
 
 The Back Office is a totally different view on the VR's database. The
 Back Office is a powerful, but also dangerous tool, if used carelessly
@@ -48,29 +50,31 @@ Main features include:
 * Browse Business Metrics
 * ...
 
+_TODO add domain model here_
+
 Staging: [https://staging.voicerepublic.com:444/](https://staging.voicerepublic.com:444/)
 
 Live: [https://voicerepublic.com:444/](https://voicerepublic.com:444/)
 
-### Mobile App
+## Mobile App
 
-#### Staging
+### Staging
 
 You have to be invited to Testfairy to receive staging builds of the
 mobile app.
 
-#### Live
+### Live
 
 _TODO post urls to stores here_
 
-## Tools
+# Tools
 
 VR uses lots of external Tools (in alphabetical order)
 
 Name              Purpose                           Groups
 ----------------- --------------------------------- -------------------------
 Amazon AWS        IaaS                              CTO
-Atmail            Email (Team)                      All
+Atmail            Email, Calendar, Contacts (Team)  All
 Bitbucket         Code Hosting                      CTO
 Browsershots      Cross Browser Testing             Developers
 CircleCI          Continous Integration             Developers
@@ -100,15 +104,15 @@ Uptime Robot      Availability Monitoring & Status  All
 webtype.com       Webfonts                          Designers
 Wordpress         Blog & CMS                        All
 
-### Atmail
+## Atmail
 
 An account has to be created for you.
 
-### Pivotal Tracker
+## Pivotal Tracker
 
 An account has to be created for you.
 
-### Slack
+## Slack
 
 You can sign up yourself with your '@voicerepublic.com' email address.
 
@@ -117,26 +121,38 @@ see what the channels are used for.
 
 [http://voicerepublic.slack.com/](http://voicerepublic.slack.com/)
 
-### Tawk.to
+## Tawk.to
 
 You have to be invited to use Tawk.to.
 
+Tawk.to has mobile apps.
+
+* 1 to 1 communication with an active customer/user
+* customer support channel
+* customer feedback channel
+* some metrics
+* logged in customers are identified
+* Shortcuts
+
 [https://dashboard.tawk.to/](https://dashboard.tawk.to/)
 
-### Testfairy
+![Screenshot Tawk.to](./images/tawk_to.png)\
+
+
+## Testfairy
 
 see `Projects > Mobile App > Staging`
 
-## Notes
+# Notes
 
-* Slack #simon
+* `#voicerepublic_tech`
+* `#vr_sys_live`
+* `#simon`
 
-### Bug Reporting
+## Bug Reporting
 
-### Feature Requesting
+## Feature Requesting
 
-### Accounts
+## Accounts
 
-* Drobbox
-* Github
-* Bitbucket
+* `Drobbox < Github < Bitbucket`
