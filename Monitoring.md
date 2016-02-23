@@ -7,8 +7,6 @@ The [local Monit configuration](https://bitbucket.org/voicerepublic/voicerepubli
 
 ## Local II: Icinga
 
-# Icinga
-
 We use Nagios' Fork Icinga for monitoring our servers.
 
 Tomáš Pospíšek did the initial implementation, so he knows best how to
@@ -78,30 +76,32 @@ define service {
 }
 ```
 
+
 ## Remote I: Uptime Robot
 
     TODO munen: add some details here
 
+
 ## Remote II: Monit on s126.de (phil)
 
-Monit config file:
+Monit config file `/etc/monit/conf.d/monit_vr.conf`
 
 ```
 check host voicerepublic.com with address voicerepublic.com
-  alert phil@voicerepublic.com
   if failed icmp type echo then alert
   if failed port 80 proto http then alert
   if failed port 443 then alert
   if failed port 1935 then alert
   if failed port 9292 then alert
+  alert monitoring@voicerepublic.com
 
 check host staging.voicerepublic.com with address staging.voicerepublic.com
-  alert phil@voicerepublic.com
   if failed icmp type echo then alert
   if failed port 80 proto http then alert
   if failed port 443 then alert
   if failed port 1935 then alert
   if failed port 9292 then alert
+  alert monitoring@voicerepublic.com
 ```
 
 ## Munin
