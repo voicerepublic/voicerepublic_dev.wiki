@@ -22,6 +22,7 @@
     - http
     - ssh
     - swap
+  - set up access to hosts via ssh keys in /var/lib/nagios
   - acceptance test the combination of above
     - sends email
     - alerts in ui
