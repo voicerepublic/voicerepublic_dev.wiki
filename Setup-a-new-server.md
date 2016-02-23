@@ -1,15 +1,5 @@
-- [ ] deploy main
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] deploy backoffice
+- [x] deploy main
+- [x] deploy backoffice
 - [ ] setup spec runner for api_specs
 - [ ] icinga 
   - hosts
@@ -26,7 +16,7 @@
   - acceptance test the combination of above
     - sends email
     - alerts in ui
-- [ ] errbit, check that it is working http://voicerepublic/pages/error
-- [ ] munin on s126.de: change ip
-- [ ] monit on s126.de: change ip
-- [ ] check uptime robot
+- [x] errbit, check that it is working http://voicerepublic/pages/error
+- [x] munin on s126.de: change ip
+- [x] check monit on s126.de
+- [x] check uptime robot
