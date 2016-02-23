@@ -1,4 +1,4 @@
-- [ ] test
+- [ ] deploy main
 - [ ] 
 - [ ] 
 - [ ] 
@@ -10,7 +10,7 @@
 - [ ] 
 - [ ] 
 - [ ] 
-- [ ] 
+- [ ] deploy backoffice
 - [ ] icinga
   - hosts
     - staging
