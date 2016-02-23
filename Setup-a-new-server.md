@@ -1,1 +1,20 @@
 - [ ] test
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] 
+- [ ] icinga
+  - current load
+  - current users
+  - disk space
+  - http
+  - ssh
+  - swap
