@@ -2,7 +2,8 @@ Seriously, at VR we take Monitoring seriously!
 
 ## Local I: Monit
 
-    TODO phil: add some details here
+The local Monit Configuration is managed by Cdist and [reads](https://bitbucket.org/voicerepublic/voicerepublic_dot_cdist/src/ec19e1c6fb7895c90365b7ee04a43a2eae408db7/type/__panter_monit/files/conf.d/developer-monit?at=master&fileviewer=file-view-default) a [monit.conf](https://github.com/munen/voicerepublic_dev/blob/integration/config/monit.conf) which is deployed with the rails app.
+
 
 ## Local II: Icinga
 
