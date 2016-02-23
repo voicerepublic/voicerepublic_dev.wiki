@@ -12,9 +12,13 @@
 - [ ] 
 - [ ] 
 - [ ] icinga
-  - current load
-  - current users
-  - disk space
-  - http
-  - ssh
-  - swap
+  - hosts
+    - staging
+    - live
+  - services
+    - current load
+    - current users
+    - disk space
+    - http
+    - ssh
+    - swap
