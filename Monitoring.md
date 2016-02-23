@@ -104,6 +104,8 @@ check host staging.voicerepublic.com with address staging.voicerepublic.com
   alert monitoring@voicerepublic.com
 ```
 
+Also uses https://gist.github.com/branch14/9976231f2a9430b75f68 to push notifications on Slack.
+
 ## Munin
 
 On s126.de `/etc/munin/munin.conf` holds the following configuration
