@@ -25,3 +25,6 @@
   - acceptance test the combination of above
     - sends email
     - alerts in ui
+- [ ] munin on s126.de: change ip
+- [ ] monit on s126.de: change ip
+- [ ] check uptime robot
