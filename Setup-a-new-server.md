@@ -26,6 +26,7 @@
   - acceptance test the combination of above
     - sends email
     - alerts in ui
+- [ ] errbit, check that it is working http://voicerepublic/pages/error
 - [ ] munin on s126.de: change ip
 - [ ] monit on s126.de: change ip
 - [ ] check uptime robot
