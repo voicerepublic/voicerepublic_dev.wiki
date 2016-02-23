@@ -11,7 +11,7 @@
 - [ ] 
 - [ ] 
 - [ ] deploy backoffice
-- [ ] icinga
+- [ ] icinga 
   - hosts
     - staging
     - live
@@ -22,3 +22,4 @@
     - http
     - ssh
     - swap
+  - acceptance test the combination of above
