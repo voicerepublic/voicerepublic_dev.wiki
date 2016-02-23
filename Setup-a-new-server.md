@@ -9,8 +9,8 @@
 - [ ] 
 - [ ] 
 - [ ] 
-- [ ] 
 - [ ] deploy backoffice
+- [ ] setup spec runner for api_specs
 - [ ] icinga 
   - hosts
     - staging
