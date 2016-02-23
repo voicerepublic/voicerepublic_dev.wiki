@@ -23,3 +23,5 @@
     - ssh
     - swap
   - acceptance test the combination of above
+    - sends email
+    - alerts in ui
