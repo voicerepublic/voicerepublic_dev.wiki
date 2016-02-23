@@ -102,3 +102,22 @@ check host staging.voicerepublic.com with address staging.voicerepublic.com
   if failed port 1935 then alert
   if failed port 9292 then alert
 ```
+
+## Munin
+
+On s126.de `/etc/munin/munin.conf` holds the following configuration
+
+```
+[staging.voicerepublic.com]
+    #address 77.109.138.13                                                                                                                                                                                                                                                
+    #address 77.109.150.163                                                                                                                                                                                                                                               
+    #address 136.243.52.230                                                                                                                                                                                                                                               
+    address 136.243.197.189
+    use_node_name yes
+
+[voicerepublic.com]
+    #address 77.109.150.133                                                                                                                                                                                                                                               
+    #address 136.243.52.231                                                                                                                                                                                                                                               
+    address 136.243.209.119
+    use_node_name yes
+```
