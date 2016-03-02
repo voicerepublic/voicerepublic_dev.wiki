@@ -18,7 +18,7 @@ Tools:
 
 More Repos:
 [[/munen/fidelity][fidelity]] |
-[[/munen/voicerepublic_dot_cdist][dot_cdist]] |
+[[https://bitbucket.org/voicerepublic/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]] |
 [[/munen/voicerepublic_mobile][mobile]]
 
