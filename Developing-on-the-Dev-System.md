@@ -19,5 +19,5 @@ Make them bind to `0.0.0.0` instead of `localhost` or `127.0.0.1`.
 
 Then you can access the apps from you host system with
 
-* http://localhost:3000/ for the main app
+* [[http://localhost:3000/]] for the main app
 * http://localhost:3001/ for the backoffice app
