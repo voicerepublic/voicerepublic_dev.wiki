@@ -1,5 +1,7 @@
 ## Port Forwards
 
+These need to be configured in your VirtualBox machine settings.
+
 | Host      | HostPort | Guest      | GuestPort |
 |-----------|----------|------------|-----------|
 | 127.0.0.1 | 1935     | (whatever) | 1935      |
