@@ -1,6 +1,7 @@
 ## BroadcastMySelf
 
 * http://novastreamapps.blogspot.ch/
+* http://www.fabriziomondo.com/blog/
 
 ## CoolMic
 
