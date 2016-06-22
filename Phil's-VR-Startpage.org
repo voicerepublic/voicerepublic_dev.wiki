@@ -14,7 +14,7 @@ Tools:
 |            | [[http://localhost:8080/stat][RTMP (8080)]]       | [[http://localhost:8081/stat][RTMP (8081)]]       | [[http://localhost:8082/stat][RTMP (8082)]]       |
 |            |            | [[http://s126.de/munin/voicerepublic.com/staging.voicerepublic.com/index.html][Munin]]      | [[http://s126.de/munin/com/voicerepublic.com/index.html][Munin]]      |
 |            |            | [[http://localhost:2812/][Monit (2812)]]      | [[http://localhost:2813/][Monit (2813)]]      |
-|            | [[http://localhost:55672/][RabbitMQ (55672)]]   | [[http://localhost:55673/][RabbitMQ (55673)]]   | [[http://localhost:55674/][RabbitMQ (55674)]]   |
+|            | [[http://localhost:15672/][RabbitMQ (55672)]]   | [[http://localhost:55673/][RabbitMQ (55673)]]   | [[http://localhost:55674/][RabbitMQ (55674)]]   |
 
 More Repos:
 [[/munen/fidelity][fidelity]] |
