@@ -20,7 +20,8 @@ More Repos:
 [[/munen/fidelity][fidelity]] |
 [[https://bitbucket.org/voicerepublic/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]] |
-[[/munen/voicerepublic_mobile][mobile]]
+[[/munen/voicerepublic_mobile][mobile]] |
+[[https://gitlab.com/voicerepublic/voicerepublic_logorrhoe][logorrhoe]]
 
 ** Open Source Repos
 
