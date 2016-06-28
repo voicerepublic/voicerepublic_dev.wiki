@@ -21,6 +21,7 @@ More Repos:
 [[https://bitbucket.org/voicerepublic/voicerepublic_dot_cdist][dot_cdist]] |
 [[/munen/voicerepublic_private][private]] |
 [[/munen/voicerepublic_mobile][mobile]] |
+[[https://gitlab.com/voicerepublic/streambox][streambox]] |
 [[https://gitlab.com/voicerepublic/voicerepublic_logorrhoe][logorrhoe]]
 
 ** Open Source Repos
