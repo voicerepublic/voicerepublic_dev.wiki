@@ -24,7 +24,8 @@ App Token 557d6dfa549be781b67307f49c47eab447a7e549
     user: tech@voicerepublic.com
     pass: Kj>WPf)MX9Hp9qE8z.
 
-#### fontastic.me (vr-icons)
+### Icons
 
-    user: tech@voicerepublic.com
-    pw: yz8YIKLFZCv3
+We use SVG symbols for the icons. All icons can be found here: [voicerepublic.com/pages/icons](http://voicerepublic.com/pages/icons).
+
+A Grunt task has been set up in the repository to convert SVG files into the correct symbol markup and add it to the icons partial:
