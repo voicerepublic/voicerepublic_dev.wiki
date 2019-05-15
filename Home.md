@@ -9,10 +9,7 @@ _This_ is the central place to document the VoiceRepublic system.
 * [[Development Strategy]]
 
 ### [[Development|Development]]
-### [[Accounts|Accounts]]
 ### [[Server Setup|Server-Setup]]
 ### [[Security|Security]]
-### [[Groupware Setup|E-Mail---calendar---contacts]]
 ### [[Flexible Rails Hosting|Flexible-Rails-Hosting]]
-### [[Legacy Servers|Legacy-Servers]]
 ### [[Public Keys]]
