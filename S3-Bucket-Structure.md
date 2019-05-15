@@ -6,4 +6,4 @@ Here you can see, that VR uses 2 naming schemes for S3 buckets "Old school" & "N
 
 There is also a migration mapping in the 2nd part of the file.
 
-In the "New school" schema you have `vr-<stage>-<topic>` where the topic is loosely coupled with features in VR.
+In the "New school" schema you have `vr-<region>-<stage>-<topic>` where the topic is loosely coupled with features in VR.
